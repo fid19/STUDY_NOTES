@@ -1,0 +1,1 @@
+-> Languages such as Javascript and Python supports dynamic arrays by default.
